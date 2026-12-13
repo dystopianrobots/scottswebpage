@@ -54,12 +54,15 @@ h1, h2 {
   color: gold;
 };
 
-/*CLICK FEATURE GAME*/
+                         /*CLICK FEATURE GAME*/
 
 #clickFeature {
   border: solid 2px #0000FF;
   border-radius: 12px;
 };
+
+.clickFeatureProjectBorder {
+  border: solid 1px #000000;
 
 .coin-face {
   position: absolute;
