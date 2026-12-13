@@ -54,7 +54,16 @@ h1, h2 {
   color: gold;
 };
 
+/*CLICK FEATURE GAME*/
+
 #clickFeature {
   border: solid 2px #0000FF;
   border-radius: 12px;
 };
+
+.coin-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  backface-visibility: hidden; /* Hides the side facing away */
