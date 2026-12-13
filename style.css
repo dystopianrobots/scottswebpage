@@ -17,6 +17,10 @@ h1, h2 {
   width: 100%;
 };
 
+.indent-one {
+  margin-left: 20%; 
+};
+
 .bold-text {
   font-weight: bold;
 };
