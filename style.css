@@ -53,3 +53,8 @@ h1, h2 {
 .gold-text {
   color: gold;
 };
+
+#clickFeature {
+  border: solid 2px #0000FF;
+  border-radius: 12px;
+};
