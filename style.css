@@ -1,72 +1,78 @@
-body {
-  color: #F0F8FF;
-  background-color: #2B547E;
-};
-
-h1, h2 {
-  text-decoration: underlined;
-};
-
-.background-photo-one {
-  background-image: url('images/githubprofilepic.jpg');
-  background-attachment: scroll;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  max-height: 80vh;
-  width: 100%;
-};
-
-.indent-one {
-  margin-left: 20%; 
-};
-
-.bold-text {
-  font-weight: bold;
-};
-
-.left-aligned {
-  text-align: left;
-};
-
-.underlined {
-  text-decoration: underlined;
-};
-
-.centered-on-page {
-  text-align: center;
-};
-
-.large-letter {
-  font-size: 1.5rem;
-};
-
-.span-large-letter {
-  border: solid 1px #000;
-  display: inline-block;
-  width: 1.8rem;
-  height: 1.8rem;
-  line-height: 1.8rem;
-  text-align: center;
-};
-
-.gold-text {
-  color: gold;
-};
-
-                         /*CLICK FEATURE GAME*/
-
-#clickFeature {
-  border: solid 2px #0000FF;
-  border-radius: 12px;
-};
-
-.clickFeatureProjectBorder {
-  border: solid 1px #000000;
-
-.coin-face {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  backface-visibility: hidden; /* Hides the side facing away */
+/*PAGE:*/
+  /*BODY:*/
+    body {
+      color: #F0F8FF;
+      background-color: #2B547E;
+    };
+  /*HEAD:*/
+  /*FOOT:*/
+  /*TEXT:*/
+    /*STYLE:*/
+      .bold-text {
+        font-weight: bold;
+      };
+      .underlined {
+        text-decoration: underlined;
+      };
+      .large-letter {
+        font-size: 1.5rem;
+      };
+      .span-large-letter {
+        border: solid 1px #000;
+        display: inline-block;
+        width: 1.8rem;
+        height: 1.8rem;
+        line-height: 1.8rem;
+        text-align: center;
+       };
+       .gold-text {
+         color: gold;
+       };
+    /*LAYOUT:*/
+      h1, h2 {
+      text-decoration: underlined;
+      };
+      .indent-one {
+      margin-left: 20%; 
+      };
+      .left-aligned {
+      text-align: left;
+      };
+      .centered-on-page {
+      text-align: center;
+      };
+  /*BACKGROUND:*/
+    .background-photo-one {
+      background-image: url('images/githubprofilepic.jpg');
+      background-attachment: scroll;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      max-height: 80vh;
+      width: 100%;
+      };
+/*-------------------------*/
+/*CLICK FEATURE GAME*/
+  /*BUTTON:*/
+    #clickFeature {
+      border: solid 2px #0000FF;
+      border-radius: 12px;
+    };
+  /*GAME/FEATURE:*/
+    .clickFeatureProjectBorder {
+      border: solid 1px #000000;
+    };
+  /*COIN:*/
+    .coin-face {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      backface-visibility: hidden; /* Hides the side facing away */
+  /*COIN SCENE:*/
+    .coin-scene {
+      width: 120px;
+      height: 120px;
+      perspective: 1000px;
+      margin: 50px auto;
+    };
