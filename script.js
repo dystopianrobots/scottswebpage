@@ -1,5 +1,8 @@
+// click feature button:
+
 const clickFeatureButton = document.getElementById(#clickFeature);
 
-ClickFeatureButton.addEventListener('click', () => {
+clickFeatureButton.addEventListener('click', () => {
   alert("You clicked the button!");
-  ClickFeatureButton.style.color = "green";
+  clickFeatureButton.style.color = "green";
+  
