@@ -89,6 +89,12 @@
     .coin-scene:hover .coin {
        transform: rotateY(180deg);
     };
+    .heads {
+      
+    };
+    .tails {
+      
+    };
   
 
 //CLEAN UP BELOW CODE AND ADD NEATLY TO ABOVE CODE
