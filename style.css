@@ -85,21 +85,13 @@
       transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
       cursor: pointer;
     };
+  /* Trigger flip on hover */
+    .coin-scene:hover .coin {
+       transform: rotateY(180deg);
+    };
+  
 
 //CLEAN UP BELOW CODE AND ADD NEATLY TO ABOVE CODE
-
-      /* Trigger flip on hover */
-.coin-scene:hover .coin {
-  transform: rotateY(180deg);
-}
-
-/* 3. Style both sides of the coin */
-.coin-face {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  border-radius: 50%;
-  backface-visibility: hidden; /* Hides the back of each face when rotated away */
   
   /* Center text/icon */
   display: flex;
