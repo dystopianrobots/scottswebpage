@@ -1,8 +1,8 @@
 // click feature button:
 
-const clickFeatureButton = document.getElementById(#clickFeature);
+const clickFeatureButton = document.getElementById('clickFeature');
 
-let boxOne = document.getElementById(#secretBoxOne);
+let boxOne = document.getElementById('secretBoxOne');
 
 clickFeatureButton.addEventListener('click', () => {
   alert("You clicked the button!");
