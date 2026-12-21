@@ -23,28 +23,31 @@
   /*FOOT:*/
 
   /*TEXT:*/
+    
 
-    /*STYLE:*/
-      .bold-text {
-        font-weight: bold;
-      };
-      .underlined {
-        text-decoration: underlined;
-      };
-      .large-letter {
-        font-size: 1.5rem;
-      };
-      .span-large-letter {
-        border: solid 1px #000;
-        display: inline-block;
-        width: 1.8rem;
-        height: 1.8rem;
-        line-height: 1.8rem;
-        text-align: center;
-       };
-       .gold-text {
-         color: gold;
-       };
+    .bold-text {
+      font-weight: bold;
+    };
+    .underlined {
+      text-decoration: underlined;
+    };
+    .in-progress {
+      /* bigger font, green or loading like style, background etc to make look similar to a loading bar */
+    };
+    .large-letter {
+      font-size: 1.5rem;
+    };
+    .span-large-letter {
+      border: solid 1px #000;
+      display: inline-block;
+      width: 1.8rem;
+      height: 1.8rem;
+      line-height: 1.8rem;
+      text-align: center;
+    };
+    .gold-text {
+      color: gold;
+    };
 
     /*LAYOUT:*/
       h1, h2 {
