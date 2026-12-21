@@ -9,6 +9,17 @@
 
   /*HEAD:*/
 
+    nav {
+      background-color: #1e293b;
+      display: flex;
+      gap: 20px; /* adds space between links */
+      padding: 15px 25px;
+    };
+    .nav-text {
+      color: #ffffff;
+      text-decoration: none;
+    };
+
   /*FOOT:*/
 
   /*TEXT:*/
