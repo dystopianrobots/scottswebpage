@@ -1,12 +1,18 @@
 /*PAGE:*/
+
   /*BODY:*/
+
     body {
       color: #F0F8FF;
       background-color: #2B547E;
     };
+
   /*HEAD:*/
+
   /*FOOT:*/
+
   /*TEXT:*/
+
     /*STYLE:*/
       .bold-text {
         font-weight: bold;
@@ -28,6 +34,7 @@
        .gold-text {
          color: gold;
        };
+
     /*LAYOUT:*/
       h1, h2 {
       text-decoration: underlined;
@@ -41,6 +48,7 @@
       .centered-on-page {
       text-align: center;
       };
+
   /*BACKGROUND:*/
     .background-photo-one {
       background-image: url('images/githubprofilepic.jpg');
@@ -51,17 +59,22 @@
       max-height: 80vh;
       width: 100%;
       };
+
 /*-------------------------*/
+
 /*CLICK FEATURE GAME*/
+
   /*BUTTON:*/
     #clickFeature {
       border: solid 2px #0000FF;
       border-radius: 12px;
     };
+
   /*GAME/FEATURE:*/
     .clickFeatureProjectBorder {
       border: solid 1px #000000;
     };
+
   /*COIN:*/
     .coin-face {
       position: absolute;
@@ -69,6 +82,7 @@
       height: 100%;
       border-radius: 50%;
       backface-visibility: hidden; /* Hides the side facing away */
+      
   /*COIN SCENE:*/
     .coin-scene {
       width: 120px;
@@ -76,6 +90,7 @@
       perspective: 1000px;
       margin: 50px auto;
     };
+      
   /*ROTATING CONTAINER:*/
     .coin {
       width: 100%;
@@ -85,6 +100,7 @@
       transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
       cursor: pointer;
     };
+      
   /* Trigger flip on hover */
     .coin-scene:hover .coin {
        transform: rotateY(180deg);
