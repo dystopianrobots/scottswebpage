@@ -62,6 +62,34 @@
       .centered-on-page {
       text-align: center;
       };
+      .centered-form {
+
+
+
+
+
+
+
+.parent-container {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  min-height: 100vh;       /* Full viewport height */
+}
+
+form {
+  width: 100%;
+  max-width: 400px;        /* Prevents the form from stretching too wide */
+}
+
+
+
+
+
+
+
+
+        
 
   /*BACKGROUND:*/
     .background-photo-one {
