@@ -94,20 +94,36 @@
         <div class="space-container"></div>
           
         <h2 id="contactMeForm" class="left-aligned"><u>Leave Scott A Message:</u></h2>
-        <div class="centered-form">
+        <div id="formParent">
           <br>
-
-
-              
-
-
-
-          
+          <form id="form" action="https://api.web3forms.com/submit" method="POST">
+            <fieldset>
+              <legend>Your Details:</legend>
+              <input type="hidden" name="access_key" value="">
+              <label for="name">(REQUIRED) Name:</label>
+              <input type="text" id="name" placeholder="Your name goes here" name="sender" required>
+              <label for="email">(optional) Email:</label>
+              <input type="email" id="senderEmail placeholder="(OPTIONAL)">
+              <label for="phone">(optional) Phone Number:</label>
+              <input type="number" id="phoneNumber" placeholder="(OPTIONAL)">
+            </fieldset>
+            <fieldset>
+              <legend>Preferred contact method:</legend>
+              <input type="radio" id="contact-email" name="contact" value="email">
+              <label for="contact-email">Email</label>
+              <input type="radio" id="contact-phone" name="contact" value="phone">
+              <label for="contact-phone">Phone</label>
+            </fieldset>
+            <fieldset>
+              <textarea name="inquiry" placeholder="Your message to me goes here..." required></textarea>
+              <button type="submit">Send</button>
+            </fieldset>
+          </form>
           <br>
         </div> 
         <br>
         
-                                   <!--multiple anchor elements with pictures and links to their respective pages go here-->
+                                   <!--multiple anchor elements with pictures and links to their respective pages go [below/my projects]-->
 
         <h2 id="myProjects" class="left-aligned"><u>My projects</u></h2>
         <div class="indent-one">
