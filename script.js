@@ -1,11 +1,11 @@
 // click feature button:
 
-const clickFeatureButton = document.getElementById('clickFeature');
+const boxOne = document.getElementById('secretBoxOne');
+boxOne.hidden = true;
 
-let boxOne = document.getElementById('secretBoxOne');
-
-clickFeatureButton.addEventListener('click', () => {
-  alert("You clicked the button!");
-  clickFeatureButton.style.color = "green";
+const cFButton = document.getElementById('clickFeature');
+cFButton.addEventListener('click', () => {
   boxOne.hidden = false;
-};
+});
+
+
